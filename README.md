@@ -2,7 +2,7 @@
 
 [Documentation](http://openc3.com)
 
-This plugin provides a load simulator target and interface to OpenC3.  Provide key performance variables and this plugin will generate a target that produces a representative load of command and telemetry packets.
+This plugin provides a load simulator target and interface to OpenC3. Provide key performance variables and this plugin will generate a target that produces a representative load of command and telemetry packets.
 
 ## Getting Started
 
@@ -25,4 +25,4 @@ FOR ALL CONTRIBUTIONS TO THE OPENC3 PROJECT, OPENC3, INC. MAINTAINS ALL RIGHTS T
 
 ## License
 
-OpenC3 is released under the AGPL v3 with a few addendums. See [LICENSE.txt](LICENSE.txt)
+LoadSim is released under the OpenC3 Builder's License. See [LICENSE.md](LICENSE.md)
