@@ -35,5 +35,11 @@ spec = Gem::Specification.new do |s|
   end
   s.license = 'OpenC3'
 
-  s.files = Dir.glob("{targets,lib,procedures,tools,microservices}/**/*") + %w(Rakefile LICENSE.md README.md plugin.txt)
+  s.files = Dir.glob("{targets,lib,procedures,public,tools,microservices}/**/*") + %w(Rakefile LICENSE.md README.md plugin.txt)
+  s.metadata = {
+    "source_code_uri" => "https://github.com/OpenC3/openc3-cosmos-load-sim",
+    "openc3_store_title" => "Load Sim",
+    "openc3_store_description" => "This plugin provides a load simulator target and interface to OpenC3. Provide key performance variables and this plugin will generate a target that produces a representative load of command and telemetry packets.",
+    "openc3_store_keywords" => "loadsim, testing",
+  }
 end

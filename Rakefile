@@ -9,7 +9,7 @@
 # LICENSE.md for more details.
 
 # Modified by OpenC3, Inc.
-# All changes Copyright 2022, OpenC3, Inc.
+# All changes Copyright 2026, OpenC3, Inc.
 # All Rights Reserved
 
 PLUGIN_NAME = Dir['*.gemspec'][0].split('.')[0..-2].join('.')

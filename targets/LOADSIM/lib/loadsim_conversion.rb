@@ -9,7 +9,7 @@
 # LICENSE.md for more details.
 
 # Modified by OpenC3, Inc.
-# All changes Copyright 2022, OpenC3, Inc.
+# All changes Copyright 2026, OpenC3, Inc.
 # All Rights Reserved
 
 require 'openc3/conversions/polynomial_conversion'

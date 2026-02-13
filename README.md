@@ -25,4 +25,4 @@ FOR ALL CONTRIBUTIONS TO THE OPENC3 PROJECT, OPENC3, INC. MAINTAINS ALL RIGHTS T
 
 ## License
 
-OpenC3 is released under the AGPL v3 with a few addendums. See [LICENSE.md](LICENSE.md)
+LoadSim is released under the OpenC3 Builder's License. See [LICENSE.md](LICENSE.md)
